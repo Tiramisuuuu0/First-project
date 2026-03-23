@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback</title>
+<link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+<header>
+    <div class="head">
+        <h1 class="title">Learning Feedback</h1>
+    </div>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="lessons.html">Lessons</a>
+<a href="quiz.html">Quiz</a>
+<a href="feedback.html">Feedback</a>
+</nav>
+
+<main class="feedback-container">
+
+    <section class="feedback-card">
+        <h2>Share Your Feedback</h2>
+        <p>Your input helps improve this learning website.</p>
+
+        <div id="feedbackDisplay"></div>
+
+        <form onsubmit="saveFeedback(event)">
+            
+            <input type="hidden" id="editIndex">
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="learning">What did you learn?</label>
+                <textarea id="learning" rows="4" placeholder="Write your answer here..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="usability">Was the website easy to use?</label>
+                <select id="usability">
+                    <option value="">Select an option</option>
+                    <option>Yes</option>
+                    <option>Somewhat</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Digital Literacy Student Project | Educational Website</p>
+</footer>
+
+<script src="feedback.js"></script>
+
+</body>
+</html>
